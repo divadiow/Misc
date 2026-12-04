@@ -1,0 +1,4 @@
+oem_t7_plug
+1.0.18
+2026-11-11 1794386329
+http://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/202611/1794386329-oem_t7_plug_UG_1.0.18.bin
