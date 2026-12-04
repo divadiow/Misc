@@ -2,3 +2,8 @@ Lefant_M1_xlljfbbnf5yjit6k
 1.8.36
 2024-08-19 1724036059
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay16074806709595RO4/17240360596fdedf56e1d.tar.gz
+
+Lefant_M210_Pro_Omni_hxdvaapu71v6ocas
+1.11.191
+2026-06-25 1782359545
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay16074806709595RO4/178235954562563b91319.tar.gz

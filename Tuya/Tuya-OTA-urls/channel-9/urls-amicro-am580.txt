@@ -1,0 +1,4 @@
+Philips_HomeRun_3000_3100_Aqua_XU3100_(Amicro_AM580_ARMv7_Linux)_wmxapn5hrbtuaw36
+0.0.75
+2023-09-08 1694169273
+https://images.tuyaeu.com/smart/firmware/upgrade/ay15723293788525psjV/169416927309f717f7aad.pack

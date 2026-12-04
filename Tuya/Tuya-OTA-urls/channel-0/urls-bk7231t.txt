@@ -342,3 +342,8 @@ HYS_03_018_bk7231t_qi4hvlw3xndxepsq
 1.1.0
 2021-09-10 1631265063
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ay1488250737181CTA8y/1631265063892de57f951.bin
+
+1703638153490cb39081f
+3.1.0
+2023-12-27 1703638153
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1488250737181CTA8y/1703638153490cb39081f.bin

@@ -1,0 +1,9 @@
+Polytherm_Polyalpha_Thermostat_k2vv9hr0yumh0vo8_1.1.5_3e52cd906614
+1.1.5
+2025-01-20 1737357260
+https://images.tuyaeu.com/smart/firmware/upgrade/ay15657387780542Lyo7/1737357260ceb3cb096ab.bin
+
+Yuposl_Dual_band_Pet_feeder_eb3olqllh0l0hvwz_5.9.0_861a7d804446
+5.9.0
+2024-12-30 1735523699
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1521004915158Sqi7u/1735523699a525e47f8fc.bin

@@ -1,0 +1,4 @@
+PNI_CT45_Thermostat_ono8zmpmwfbm06ke_0.1.7_07e13bb78afb
+0.1.7
+2025-10-23 1761200302
+https://images.tuyaeu.com/smart/firmware/upgrade/ay15363081105326zLBj/176120030265a74372dcb.bin

@@ -1,0 +1,24 @@
+Nutri_pet_feeder_qotaocqtaakqv9w3
+1.2.19
+2019-06-26 1561541734
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ay1542071090990VYk4Y/156154173448c2ac09bcf.bin
+
+Faroro_PF50_Pet_feeder_vglnuveujzyrpku9_1.6.0_4e58408821f2
+1.6.0
+2022-03-28 1648457382
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1521004915158Sqi7u/1648457382c756e30e61b.bin
+
+Faroro_PF50_Pet_feeder_g4coy3ffpt7nzchu_1.6.0_d8a3edd84b7b
+1.6.0
+2022-03-28 1648458551
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1521004915158Sqi7u/16484585511427177b744.bin
+
+Nedis_Pet_feeder_yxhdmalt36kbawev_1.0.1_9ccc645ba713
+1.0.1
+2021-04-20 1618913109
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1541381385946hoIoV/1618913109102b41b274c.bin
+
+Petoneer_Fresco_Hydrate_Ultra_Pet_fountain_cuw2k3ho3e25fade_1.1.10_ceba5bf93d5f
+1.1.10
+2020-03-16 1584349306
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1542071090990VYk4Y/15843493064a6ca03ce1a.bin

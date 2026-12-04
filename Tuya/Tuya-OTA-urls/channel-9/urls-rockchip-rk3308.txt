@@ -12,3 +12,8 @@ rk3308bs-A3-0_6_6-NormalServer
 0.6.6
 2022-07-12 1657615093
 https://images.tuyaeu.com/smart/firmware/acc/bay1593764112481mNNc/165761509349e70719328.CleanPack
+
+rk3308bs-A3-0_6_6-NormalServer
+0.6.6
+2022-08-02 1659447557
+https://images.tuyaeu.com/smart/firmware/acc/bay1644825584819nEW8/1659447557ad84b47a17a.CleanPack

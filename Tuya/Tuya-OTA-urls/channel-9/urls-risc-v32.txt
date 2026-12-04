@@ -1,0 +1,24 @@
+Moes_Star_Feather_Quad_Switch_fc1eu0_Smart_scene_switch_unowxanmum3uzkur_1.1.12_74aa094f3159
+1.1.12
+2025-08-01 1754016521
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1555059089863sMgqv/17540165217c865632970.bin
+
+Moes_Star_Feather_Triple_Switch_e1kbqips_Smart_scene_switch_qcyyaszyvr5bwkm4_1.1.12_8bc4bbcb2c1f
+1.1.12
+2025-08-01 1754035043
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1555059089863sMgqv/175403504335223f7b17f.bin
+
+Tuya_1-gang_scenario_smart_switch_i8wvbdaj6rdcnol5_1.1.12_9e9d69fb5acf
+1.1.12
+2025-08-01 1754016343
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1555059089863sMgqv/17540163438aa6ae2d0b9.bin
+
+Tuya_2-gang_scenario_smart_switch_bzmiok2hiprohlgt_1.1.12_c432d12a9c22
+1.1.12
+2025-08-01 1754016377
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1555059089863sMgqv/1754016377012d9561153.bin
+
+Tuya_3-gang_scenario_smart_switch_oimjwjxmjht95nzw_1.1.12_ddf9c389e0b1
+1.1.12
+2025-08-01 1754016406
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1555059089863sMgqv/17540164064f232a52533.bin

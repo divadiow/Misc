@@ -1367,3 +1367,8 @@ esp_kaite_4_plug
 1.0.9
 2018-05-12 1526119596
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/201805/1526119596-esp_kaite_4_plug_ug_1.0.9.bin
+
+cuco_sw5_rf915
+1.0.3
+2020-06-12 1591947854
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/202006/1591947854-cuco_sw5_rf915_ug_1.0.3.bin

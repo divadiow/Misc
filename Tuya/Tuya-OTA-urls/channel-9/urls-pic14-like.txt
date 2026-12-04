@@ -1,0 +1,14 @@
+Parkside_PLGS2012A1_Battery_charger_h6pglenun37dzsgo_1.0.9_12b6f4573824
+1.0.9
+2022-02-12 1644635294
+https://images.tuyaeu.com/smart/firmware/upgrade/bay16038529415135NEl/1644635294346011ad730.bin
+
+Parkside_Performance_Smart_Battery_4Ah_z5ztlw3k_1.1.0_2fe9e4a6cfe4
+1.1.0
+2021-12-15 1639547254
+https://images.tuyaeu.com/smart/firmware/upgrade/bay16038529415135NEl/16395472540d531a8ccc0.bin
+
+Parkside_Performance_Smart_Battery_8Ah_ajrhf1aj_1.1.0_4b91de462605
+1.1.0
+2021-12-15 1639546898
+https://images.tuyaeu.com/smart/firmware/upgrade/bay16038529415135NEl/16395468983d46ab1fa50.bin

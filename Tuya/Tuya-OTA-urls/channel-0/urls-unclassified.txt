@@ -107,3 +107,8 @@ https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ay
 1.1.12
 2025-03-20 1742474135
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay16048871493199Sbw/1742474135a30331a3c66.bin
+
+1786175965b3ddaa302ad
+0.0.38
+2026-08-08 1786175965
+https://images.tuyaeu.com/smart/firmware/upgrade/bay1619086147496x4lS/1786175965b3ddaa302ad.bin

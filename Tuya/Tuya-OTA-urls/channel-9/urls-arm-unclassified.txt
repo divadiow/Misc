@@ -27,3 +27,13 @@ https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ba
 2.0.6
 2026-11-19 1795070711
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay1753355940270mFgB/179507071127f1864e8e7.bin
+
+T21_air_fryer_alternate_profile_xknldxif2q9jkplb
+1.0.2
+2019-12-12 1576115000
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ay1533718828917HNmxD/157611500025a93e211b4.bin
+
+158719145284456983468
+1.2.2
+2020-04-18 1587191452
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1521275236617KA7xc/158719145284456983468.bin

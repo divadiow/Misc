@@ -1,0 +1,14 @@
+Computherm_Q20_Thermostat_ajiidg1xj03fdut3_1.6.2_0b4a820dcc3a
+1.6.2
+2025-11-04 1762218389
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1541463935213XqnXM/1762218389a8520580e14.bin
+
+EBELONG_ERC2303-W_CCT_strip_actuator_z2t8dvoh58bg6rot_1.0.5_4748000c69b9
+1.0.5
+2022-12-20 1671524629
+https://images.tuyaeu.com/smart/firmware/upgrade/ay14939862722938yOM2/1671524629ee494f75285.bin
+
+Plikc_Ario_Wifi_PLKARW100_Air_vent_lc29ihcc61xcyhyj_1.4.9_819020436a89
+1.4.9
+2024-06-12 1718173131
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1541463935213XqnXM/1718173131ea2816e9a1d.bin

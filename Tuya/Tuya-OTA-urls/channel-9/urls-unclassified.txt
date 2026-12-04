@@ -228,11 +228,6 @@ Breville_Smart_Mist_Top_LAH508_Humidifier_6pxoqf0qpaxqtpj3_1.0.1_b427fdb8158c
 2021-01-28 1611816855
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1525674518576sZ8gy/1611816855926f9d9b365.bin
 
-Breville_the_All_Climate_2-in-1_Dehumidifier_&_Purifier_BAD358_lcjqatjseirq4msl_1.0.8_9f6f9fa4bba3
-1.0.8
-2025-07-11 1752225493
-https://images.tuyaeu.com/smart/firmware/upgrade/bay1677234222373n1No/1752225493d24b4c41c52.bin
-
 C6-DU4L_WS_TYB_L_UP
 30.1.9
 2021-11-12 1636689496
@@ -277,11 +272,6 @@ CO2_Detector_59s19z5m_1.1.9_3db0ddaa54bf
 1.1.9
 2023-05-25 1684979748
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1537005524478pGtw5/16849797488d170eeb04e.bin
-
-Computherm_Q20_Thermostat_ajiidg1xj03fdut3_1.6.2_0b4a820dcc3a
-1.6.2
-2025-11-04 1762218389
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1541463935213XqnXM/1762218389a8520580e14.bin
 
 Connecte_Thermostat_4hbx5cvx_1.0.7_9e81430d2038
 1.0.7
@@ -368,11 +358,6 @@ EARU_Electronic_EASEM-D_Multi-circuit_power_meter_tehjajiyfp2phy4d_1.0.14_7dd149
 2024-11-15 1731656405
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1515026431018saCFs/1731656405e3b7d547a61.bin
 
-EBELONG_ERC2303-W_CCT_strip_actuator_z2t8dvoh58bg6rot_1.0.5_4748000c69b9
-1.0.5
-2022-12-20 1671524629
-https://images.tuyaeu.com/smart/firmware/upgrade/ay14939862722938yOM2/1671524629ee494f75285.bin
-
 ELAMOR_M15_WIFI_01_Smart_lock_26bwvzlm7ejz0ql8_1.1.2_4d21d5a990ee
 1.1.2
 2022-04-11 1649690344
@@ -437,16 +422,6 @@ Fairland_Mr.Pure_Salt_chlorinator_5ls2jw49hpczwqng_1.10.9_9d200754f26b
 1.10.9
 2025-08-05 1754391837
 https://images.tuyaeu.com/smart/firmware/upgrade/bay1599813805468FOiE/1754391837ae11ededccf.bin
-
-Faroro_PF50_Pet_feeder_g4coy3ffpt7nzchu_1.6.0_d8a3edd84b7b
-1.6.0
-2022-03-28 1648458551
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1521004915158Sqi7u/16484585511427177b744.bin
-
-Faroro_PF50_Pet_feeder_vglnuveujzyrpku9_1.6.0_4e58408821f2
-1.6.0
-2022-03-28 1648457382
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1521004915158Sqi7u/1648457382c756e30e61b.bin
 
 FP-Thermostat_ilzkxrav_1.1.3_d362c3e83d70
 1.1.3
@@ -733,16 +708,6 @@ Modern_Flames_Landscape_Pro_Slim_Fireplace_v4r5dzjgkhnagnqc_1.2.7_8849c1a95edf
 2023-07-25 1690246529
 https://images.tuyaeu.com/smart/firmware/acc/ay1541025729425kVrN0/1690246529041d1089c5a.BIN
 
-Moes_Star_Feather_Quad_Switch_fc1eu0_Smart_scene_switch_unowxanmum3uzkur_1.1.12_74aa094f3159
-1.1.12
-2025-08-01 1754016521
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1555059089863sMgqv/17540165217c865632970.bin
-
-Moes_Star_Feather_Triple_Switch_e1kbqips_Smart_scene_switch_qcyyaszyvr5bwkm4_1.1.12_8bc4bbcb2c1f
-1.1.12
-2025-08-01 1754035043
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1555059089863sMgqv/175403504335223f7b17f.bin
-
 Moes_TRV605_TRV606_Radiator_thermostat_rtrmfadk_1.0.5_a10c281f77cc
 1.0.5
 2025-08-25 1756123605
@@ -777,11 +742,6 @@ MW_SC10_wyvu1hlo3s9weqt9_1.0.4_c7fdb44298fd
 1.0.4
 2026-04-29 1777455814
 https://images.tuyaeu.com/smart/firmware/upgrade/bay1597138399994SXAB/1777455814626233beb76.bin
-
-Nedis_Pet_feeder_yxhdmalt36kbawev_1.0.1_9ccc645ba713
-1.0.1
-2021-04-20 1618913109
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1541381385946hoIoV/1618913109102b41b274c.bin
 
 Neo_2208_xyvel8lfnudadrm9_1.3.3_e1ca3f499840
 1.3.3
@@ -853,21 +813,6 @@ Palicy_EC_Pro_20_Chlorine_generator_4lzloikpfiinsmea_1.0.4_3882f85ff96b
 2025-05-24 1748051903
 https://images.tuyaeu.com/smart/firmware/upgrade/bay1726191364539vZ28/1748051903625068b091e.bin
 
-Parkside_Performance_Smart_Battery_4Ah_z5ztlw3k_1.1.0_2fe9e4a6cfe4
-1.1.0
-2021-12-15 1639547254
-https://images.tuyaeu.com/smart/firmware/upgrade/bay16038529415135NEl/16395472540d531a8ccc0.bin
-
-Parkside_Performance_Smart_Battery_8Ah_ajrhf1aj_1.1.0_4b91de462605
-1.1.0
-2021-12-15 1639546898
-https://images.tuyaeu.com/smart/firmware/upgrade/bay16038529415135NEl/16395468983d46ab1fa50.bin
-
-Parkside_PLGS2012A1_Battery_charger_h6pglenun37dzsgo_1.0.9_12b6f4573824
-1.0.9
-2022-02-12 1644635294
-https://images.tuyaeu.com/smart/firmware/upgrade/bay16038529415135NEl/1644635294346011ad730.bin
-
 PAWBBY_Smart_Automatic_Cat_Litter_Box_fetjzvf6o6dihnhq_1.2.5_2b3831aea6f2
 1.2.5
 2024-01-03 1704277164
@@ -898,11 +843,6 @@ Petlibro_PLAF103_Pet_feeder_tyjxq8vanjxpn7kb_1.1.19_4144a08b5a54
 2022-10-21 1666352487
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1577717726791liVBu/1666352487b15abff1cbc.bin
 
-Petoneer_Fresco_Hydrate_Ultra_Pet_fountain_cuw2k3ho3e25fade_1.1.10_ceba5bf93d5f
-1.1.10
-2020-03-16 1584349306
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1542071090990VYk4Y/15843493064a6ca03ce1a.bin
-
 Petree_Petree_2.0_Litter_box_1kufldu6g6l53rsy_2.0.0_924c7690c023
 2.0.0
 2022-06-10 1654830820
@@ -923,11 +863,6 @@ PIXI_Smart_Feeder_rlm2m69n0xzcvjpq_1.0.12_7f0f269134d7
 2020-12-10 1607597273
 https://images.tuyaeu.com/smart/firmware/upgrade/bay1583188063253SYm3/1607597273375efc0baa9.bin
 
-Plikc_Ario_Wifi_PLKARW100_Air_vent_lc29ihcc61xcyhyj_1.4.9_819020436a89
-1.4.9
-2024-06-12 1718173131
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1541463935213XqnXM/1718173131ea2816e9a1d.bin
-
 Plikc_Neve_X_W_Thermostat_5kwgvcaqzzkzrftu_1.4.6_8b949c42b27b
 1.4.6
 2021-04-15 1618451820
@@ -938,20 +873,10 @@ PN-CF01_Auto_Pet_Feeder_bsskmojt2nazzvjl_1.1.9_9e677d6ab274
 2026-01-08 1767841401
 https://images.tuyaeu.com/smart/firmware/upgrade/bay1628574157811uQBd/1767841401bc62477ee2f.bin
 
-PNI_CT45_Thermostat_ono8zmpmwfbm06ke_0.1.7_07e13bb78afb
-0.1.7
-2025-10-23 1761200302
-https://images.tuyaeu.com/smart/firmware/upgrade/ay15363081105326zLBj/176120030265a74372dcb.bin
-
 Point_POPANW600_Panel_heater_nqj51hxb2tx5kklv_1.0.2_6ab85013a762
 1.0.2
 2023-12-30 1703925744
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1539227988887IiWcc/17039257442276a26c23a.bin
-
-Polytherm_Polyalpha_Thermostat_k2vv9hr0yumh0vo8_1.1.5_3e52cd906614
-1.1.5
-2025-01-20 1737357260
-https://images.tuyaeu.com/smart/firmware/upgrade/ay15657387780542Lyo7/1737357260ceb3cb096ab.bin
 
 Pool_Cleaner_TA_dam7i9gk_1.0.2_5eab5cd8a8b0
 1.0.2
@@ -1423,21 +1348,6 @@ Tuvio_TUH07DE_ma3uzk3nvzpxhsbn_1.1.4_e700eb710caf
 2025-08-12 1755004852
 https://images.tuyaeu.com/smart/firmware/upgrade/bay1634110239464qD9e/17550048523f6fab93552.bin
 
-Tuya_1-gang_scenario_smart_switch_i8wvbdaj6rdcnol5_1.1.12_9e9d69fb5acf
-1.1.12
-2025-08-01 1754016343
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1555059089863sMgqv/17540163438aa6ae2d0b9.bin
-
-Tuya_2-gang_scenario_smart_switch_bzmiok2hiprohlgt_1.1.12_c432d12a9c22
-1.1.12
-2025-08-01 1754016377
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1555059089863sMgqv/1754016377012d9561153.bin
-
-Tuya_3-gang_scenario_smart_switch_oimjwjxmjht95nzw_1.1.12_ddf9c389e0b1
-1.1.12
-2025-08-01 1754016406
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1555059089863sMgqv/17540164064f232a52533.bin
-
 Tuya_Breaker_fqncgm4ucg5ckqtu_1.0.2_989e9efe3aa9
 1.0.2
 2026-04-02 1775119966
@@ -1643,11 +1553,6 @@ V3_Robot_vacuum_o30y8jelaluvb6h7_0.1.2_bcdf226a982a
 2023-12-28 1703759124
 https://images.tuyaeu.com/smart/firmware/upgrade/ay15274699417350SyaI/170375912476869a9e19c.bin
 
-Venta_Original_Connect_AH510_AH515_Humidifier_ecihf2xeg7ghlfnh_1.4.0_fa77fc863886
-1.4.0
-2026-04-22 1776822766
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1516260237145kZ0GD/1776822766af84e872f0b.bin
-
 Water_Level_Monitor_cwrapdzslzzacmjb_1.1.1_4733d27e4759
 1.1.1
 2025-11-25 1764054650
@@ -1742,11 +1647,6 @@ WT198_Smart_WiFi_Thermostat_ojgqfmphr2s5qqeb_1.3.7_417ea5a0ec0a
 1.3.7
 2026-01-20 1768877079
 https://images.tuyaeu.com/smart/firmware/upgrade/bay1671175132655mOtP/1768877079447af11424d.bin
-
-Yuposl_Dual_band_Pet_feeder_eb3olqllh0l0hvwz_5.9.0_861a7d804446
-5.9.0
-2024-12-30 1735523699
-https://images.tuyaeu.com/smart/firmware/upgrade/ay1521004915158Sqi7u/1735523699a525e47f8fc.bin
 
 ZEDAR_K1200_Cat_Litter_Box_pv7gwtryo6uccfn1_2.3.5_39a4beb2311d
 2.3.5
@@ -2217,3 +2117,18 @@ https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ba
 0.0.2
 2025-06-19 1750332022
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/acc/bay1672987115537J3X8/17503320226c35de1c2dc.bin
+
+17380555873b17e0d49e0
+0.3.31
+2025-01-28 1738055587
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1534681176370JSCKe/17380555873b17e0d49e0.bin
+
+Gemstone
+1.3.9
+2020-11-11 1605096520
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1559964562591pBEQG/1605096520395bb34c3f8.bin
+
+1739414166021c8753acd
+0.0.43
+2025-02-13 1739414166
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1540862936681L72L3/1739414166021c8753acd.pack
