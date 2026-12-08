@@ -52,3 +52,8 @@ https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ba
 1.1.4
 2025-03-29 1743235059
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay1605149472695Vxa2/1743235059b0cb7488dbf.bin
+
+1-433_4vrqfjb8jftlw7ep
+1.5.4
+2026-06-13 1781341054
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay1745074127364tYax/1781341054889744aa389.bin
