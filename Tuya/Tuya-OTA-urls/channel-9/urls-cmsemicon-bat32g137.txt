@@ -1,0 +1,9 @@
+1791442283680821845c8
+1.2.5
+2026-10-08 1791442283
+https://images.tuyaeu.com/smart/firmware/upgrade/ay1538277052855U5oXO/1791442283680821845c8.bin
+
+PATBRELA_MSP01_unvgwjvxa1dgmzjz_1.5.4_0e2f6c0508cd
+1.5.4
+2026-09-07 1788748925
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay17568680865918eWb/1788748925c9b4837bd91.bin

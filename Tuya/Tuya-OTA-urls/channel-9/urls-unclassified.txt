@@ -933,16 +933,6 @@ Proscenic_T21_Air_Fryer_ngdn90sk1yqmk9ww_1.0.2_2a086a8fd8d9
 2019-12-10 1575971961
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1533718828917HNmxD/1575971961dcb2acb9aab.bin
 
-R13_LCD_Smart_Wifi_Thermostat_wzatd269tbc3qwbe_1.1.0_2d2415d26c5c
-1.1.0
-2026-05-22 1779420537
-https://images.tuyaeu.com/smart/firmware/upgrade/bay1671175132655mOtP/177942053705b0c481ca5.bin
-
-R13_LED_Smart_WiFi_Thermostat_d18cih052cvtrr3l_1.0.7_408d1dcf27e6
-1.0.7
-2026-05-22 1779420449
-https://images.tuyaeu.com/smart/firmware/upgrade/bay1671175132655mOtP/17794204493996eee93a7.bin
-
 Realme_TechLife_P058-T3_Robot_vacuum_aayuntqnrmc7jnq9_0.3.9_4b0548fc229b
 0.3.9
 2021-08-27 1630063024
@@ -1092,11 +1082,6 @@ Smart_WiFi_Controller_a31qwchfeqkwkffo_1.0.2_1da523f82e40
 1.0.2
 2026-03-05 1772692634
 https://images.tuyaeu.com/smart/firmware/upgrade/bay1589959502650E5Q5/1772692634fc284c270c1.bin
-
-Smart_WiFi_Thermostat_BGL_txpkybaq7fp8mrwa_1.0.9_9eefb6825cd6
-1.0.9
-2025-07-07 1751903090
-https://images.tuyaeu.com/smart/firmware/upgrade/bay1671175132655mOtP/175190309024cabdd846d.bin
 
 Smartmi_Air_Purifier_P1_nedhywwbir5vbypd_1.0.43_fc4d8dff168c
 1.0.43
@@ -1423,11 +1408,6 @@ Tuya_Power_Clamp_sjcz5yxldgbelvsq_1.0.3_80ae4c86fef2
 2021-11-11 1636601704
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1515026431018saCFs/1636601704ef279ef3d71.bin
 
-Tuya_R11-B_Smart_WiFi_Thermostat_wb5zvenpm04lf9xd_1.1.5_5dec81c0fe29
-1.1.5
-2026-01-16 1768534996
-https://images.tuyaeu.com/smart/firmware/upgrade/bay1671175132655mOtP/1768534996f0a6bee432e.bin
-
 Tuya_R11_Robot_vacuum_5ajwv18j6hx6dawf_1.4.7_2fe7c53fc497.pack
 1.4.7
 2026-09-15 1789447421
@@ -1588,11 +1568,6 @@ WiFi_Pet_Feeder_l6v4blghniggaoal_1.7.0_bffaf97987b9
 2023-01-17 1673937675
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1521004915158Sqi7u/16739376757d98903d07e.bin
 
-WiFi_Smart_Gas_Boiler_Thermostat_fi6dne5tu4t1nm6j_1.1.0_195667137784
-1.1.0
-2026-01-17 1768639321
-https://images.tuyaeu.com/smart/firmware/upgrade/bay1671175132655mOtP/17686393211dfadeb0d78.bin
-
 WiFi_Smart_Gateway_uiukq4fmwdyjnffv_1.9.9_691b3c4f4d22
 1.9.9
 2022-03-29 1648532956
@@ -1642,11 +1617,6 @@ WS06-T1-3S_Weather_station_q6fgexhltimjtyow_1.1.6_b706fdeb321a
 1.1.6
 2025-10-16 1760607791
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1525749833414yotNt/1760607791d2b1aee5529.bin
-
-WT198_Smart_WiFi_Thermostat_ojgqfmphr2s5qqeb_1.3.7_417ea5a0ec0a
-1.3.7
-2026-01-20 1768877079
-https://images.tuyaeu.com/smart/firmware/upgrade/bay1671175132655mOtP/1768877079447af11424d.bin
 
 ZEDAR_K1200_Cat_Litter_Box_pv7gwtryo6uccfn1_2.3.5_39a4beb2311d
 2.3.5
@@ -1722,11 +1692,6 @@ Dreamegg_Sunrise_1Plus_yible1syyda3s5iv_1.3.7_f03dc2236ebd
 1.3.7
 2026-04-21 1776757828
 https://images.tuyaeu.com/smart/firmware/upgrade/bay16691937081900wqy/1776757828417e14e1da5.bin
-
-PATBRELA_MSP01_unvgwjvxa1dgmzjz_1.5.4_0e2f6c0508cd
-1.5.4
-2026-09-07 1788748925
-https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay17568680865918eWb/1788748925c9b4837bd91.bin
 
 Poolex_Aqualyser_Flex_znwak16puku13ysy_1.4.1_30881ca8f51d
 1.4.1
@@ -2033,11 +1998,6 @@ Molly_Cody_Smart_Feeder_Titan_WIFI_gh0lmtxb5fumm0ad
 2025-12-25 1766633853
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay1628574157811uQBd/176663385376e366d3470.bin
 
-R15_Zigbee_Smart_Thermostat_Cooling_Capable_agcxaw3f_1.0.8_842ae7031955
-1.0.8
-2026-10-28 1793153856
-https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay1671175132655mOtP/179315385674ee87ce574.bin
-
 1789806122a36330a4e18
 1.1.6
 2026-09-19 1789806122
@@ -2132,3 +2092,4 @@ https://images.tuyaeu.com/smart/firmware/upgrade/ay1559964562591pBEQG/1605096520
 0.0.43
 2025-02-13 1739414166
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1540862936681L72L3/1739414166021c8753acd.pack
+

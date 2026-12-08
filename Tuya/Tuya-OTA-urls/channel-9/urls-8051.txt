@@ -3,7 +3,3 @@ Venta_Original_Connect_AH510_AH515_Humidifier_ecihf2xeg7ghlfnh_1.4.0_fa77fc86388
 2026-04-22 1776822766
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1516260237145kZ0GD/1776822766af84e872f0b.bin
 
-Breville_the_All_Climate_2-in-1_Dehumidifier_&_Purifier_BAD358_lcjqatjseirq4msl_1.0.8_9f6f9fa4bba3
-1.0.8
-2025-07-11 1752225493
-https://images.tuyaeu.com/smart/firmware/upgrade/bay1677234222373n1No/1752225493d24b4c41c52.bin
