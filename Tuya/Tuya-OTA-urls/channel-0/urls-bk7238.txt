@@ -322,3 +322,8 @@ ZJ0001_P3_BK7238_DREAM_STRIP
 0.0.38
 2026-08-08 1786176297
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay1619086147496x4lS/17861762970233271914b.bin
+
+1776073637bbae54b966b
+1.0.1
+2026-04-13 1776073637
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay1725238707487QFB8/1776073637bbae54b966b.bin

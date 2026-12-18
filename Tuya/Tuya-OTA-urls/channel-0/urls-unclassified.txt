@@ -107,3 +107,8 @@ https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ba
 0.0.38
 2026-08-08 1786175965
 https://images.tuyaeu.com/smart/firmware/upgrade/bay1619086147496x4lS/1786175965b3ddaa302ad.bin
+
+V8P_STA_20260616.4.76 + V8P_IPC_20260413.180
+4.76.180
+2026-06-16 1781596676
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/bay1776064471851WABL/17815966765899eb4e94d.bin

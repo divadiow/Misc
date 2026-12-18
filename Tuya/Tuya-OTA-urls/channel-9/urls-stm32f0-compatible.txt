@@ -8,3 +8,8 @@ smart_cloth_hanger_AFH_Y1_zxq5bvclr2r14t4p_1.3.0_f659439dd6ed
 2020-07-24 1595578579
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1550028012135ipmEm/1595578579a655bf05de3.bin
 
+9301_9302_MCU_keyf7jaa5x3x3skj
+2.0.0
+2019-11-21 1574306054
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ay1505894264472NH5qr/15743060544482843425d.bin
+

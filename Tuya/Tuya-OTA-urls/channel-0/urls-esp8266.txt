@@ -1372,3 +1372,8 @@ cuco_sw5_rf915
 1.0.3
 2020-06-12 1591947854
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/202006/1591947854-cuco_sw5_rf915_ug_1.0.3.bin
+
+esp_v9801_1plug_copy_zhika
+1.1.6
+2020-06-01 1591000392
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/202006/1591000392-esp_v9801_1plug_copy_zhika_ug_TLS_1.1.6.bin

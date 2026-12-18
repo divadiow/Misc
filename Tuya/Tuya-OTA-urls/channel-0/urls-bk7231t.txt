@@ -347,3 +347,8 @@ https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ay
 3.1.0
 2023-12-27 1703638153
 https://images.tuyaeu.com/smart/firmware/upgrade/ay1488250737181CTA8y/1703638153490cb39081f.bin
+
+oem_bk7231s_plug5_dltj_ty
+1.1.3
+2021-05-14 1620960685
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/202105/1620960685-oem_bk7231s_plug5_dltj_ty_UG_1.1.3.bin

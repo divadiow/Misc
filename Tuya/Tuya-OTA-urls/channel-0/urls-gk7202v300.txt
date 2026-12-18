@@ -17,3 +17,8 @@ peehool_tuya_gk7202
 1.9.9
 2023-05-27 1685168031
 https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ay1565839075983OpfF2/1685168031a3d08a6ec67.zip
+
+MD7LATY
+0.0.21
+2025-02-18 1739872049
+https://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/ay1570691400137bt9FZ/173987204902df1129ef4.bin
